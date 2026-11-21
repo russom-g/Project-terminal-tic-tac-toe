@@ -17,19 +17,14 @@
 */
 export function printBoard(board) {
 	const formatCell = (cell) => (cell === "_" ? " " : cell);
+	const separator = "=================";
 
-	console.log(
-		` ${formatCell(board[0][0])} | ${formatCell(board[0][1])} | ${formatCell(board[0][2])} `,
-	);
-	console.log("=================");
-	console.log(
-		` ${formatCell(board[1][0])} | ${formatCell(board[1][1])} | ${formatCell(board[1][2])} `,
-	);
-	console.log("=================");
-	console.log(
-		` ${formatCell(board[2][0])} | ${formatCell(board[2][1])} | ${formatCell(board[2][2])} `,
-	);
-	console.log("=================");
+	board.forEach((row) => {
+		console.log(
+			` ${formatCell(row[0])} | ${formatCell(row[1])} | ${formatCell(row[2])} `,
+		);
+		console.log(separator);
+	});
 }
 
 /*
