@@ -21,7 +21,7 @@ export function printBoard(board) {
 
 	board.forEach((row) => {
 		console.log(
-			` ${formatCell(row[0])} | ${formatCell(row[1])} | ${formatCell(row[2])} `,
+			`  ${formatCell(row[0])}  |  ${formatCell(row[1])}  |  ${formatCell(row[2])}  `,
 		);
 		console.log(separator);
 	});
