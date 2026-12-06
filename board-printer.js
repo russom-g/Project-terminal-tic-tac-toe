@@ -16,6 +16,15 @@
     Test your function by calling it with an example tic-tac-toe board.
 */
 export function printBoard(board) {
+	const formatCell = (cell) => (cell === "_" ? " " : cell);
+	const separator = "=================";
+
+	board.forEach((row) => {
+		console.log(
+			` ${formatCell(row[0])} | ${formatCell(row[1])} | ${formatCell(row[2])} `,
+		);
+		console.log(separator);
+	});
 }
 
 /*
@@ -24,4 +33,12 @@ export function printBoard(board) {
         - return false if there are still moves that can be made
 */
 export function checkIfNoMovesLeft(board) {
+	for (let row of board) {
+		for (let cell of row) {
+			if (cell === "_") {
+				return false;
+			}
+		}
+	}
+	return true;
 }
