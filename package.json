@@ -5,6 +5,7 @@
   "type": "module",
   "main": "play.js",
   "scripts": {
+    "start": "node play.js",
     "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js"
   },
   "author": "",
